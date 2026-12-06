@@ -146,7 +146,7 @@ function setLanguage(lang) {
         document.title = translations[lang]["title"];
         window.cvAlertMsg = lang === 'ar' ? "سيرتي الذاتية ستكون متاحة قريباً!" : "My CV will be available soon!";
 
-        // ترجمة كل النصوص 
+        // ترجمة كل النصوص
         const elements = document.querySelectorAll('[data-key]');
         elements.forEach(el => {
             const key = el.getAttribute('data-key');
