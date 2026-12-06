@@ -41,7 +41,7 @@ let words = typingWords[currentLang];
 ========================================= */
 const translations = {
     en: {
-        "title": "Seif Ahmed | Portfolio",
+        "title": "Seif Soliman | Portfolio",
         "nav-about": "About",
         "nav-education": "Education",
         "nav-skills": "Skills",
@@ -49,7 +49,7 @@ const translations = {
         "nav-certificates": "Certificates",
         "nav-contact": "Contact",
         "hero-avail": "<span class='pulse-dot'></span> Available for Opportunities",
-        "hero-hi": "Hi, I'm <span class='gradient-text'>Seif Ahmed</span>",
+        "hero-hi": "Hi, I'm <span class='gradient-text'>Seif Soliman</span>",
         "hero-iam": "I am a ",
         "hero-desc": "Passionate CS student creating modern web applications and smart Python solutions.",
         "hero-btn-work": "View My Work <i class='fas fa-arrow-right'></i>",
@@ -86,7 +86,7 @@ const translations = {
         "contact-link": "Send Email <i class='fas fa-paper-plane'></i>"
     },
     ar: {
-        "title": "سيف أحمد | بورتفوليو",
+        "title": "سيف سليمان | بورتفوليو",
         "nav-about": "من أنا",
         "nav-education": "التعليم",
         "nav-skills": "المهارات",
@@ -94,7 +94,7 @@ const translations = {
         "nav-certificates": "الشهادات",
         "nav-contact": "تواصل معي",
         "hero-avail": "<span class='pulse-dot'></span> متاح لفرص العمل",
-        "hero-hi": "أهلاً، أنا <span class='gradient-text'>سيف أحمد</span>",
+        "hero-hi": "أهلاً، أنا <span class='gradient-text'>سيف سليمان</span>",
         "hero-iam": "أنا ",
         "hero-desc": "طالب شغوف بعلوم الحاسب، أطور تطبيقات ويب حديثة وحلول برمجية ذكية باستخدام بايثون.",
         "hero-btn-work": "شاهد أعمالي <i class='fas fa-arrow-left'></i>",
